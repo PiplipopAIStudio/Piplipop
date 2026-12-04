@@ -9,6 +9,10 @@ This is a static, build-free website for the PipliPop game. It contains the home
 - `privacy-policy.html` — PipliPop and website privacy policy
 - `pip.png` — Pip character used as the website brand mark
 - `styles.css` — shared responsive styles
+- `navigation.js` - mouse hover and dismissal for the Games disclosure. The native HTML disclosure also supports tap and keyboard activation.
+- `memory-match.html`, `block-rush.html`, `coloring-world.html`, `sparkle-studio.html`, and `jigsaw-puzzle.html` - illustrated gameplay guides
+- `art/` - optimized WebP artwork, logos, and Android imagery.
+- `art/guides/` - five phone and five tablet captures per game, in walkthrough order. The supplied PNG originals are in the repository's `Screenshot/` folder. The published pages only need the WebP copies.
 
 The Contact Us page links to the closed-test signup and feedback forms. Form responses and uploaded screenshots are managed in the owner's Google account; keep form collaborators, response sheets, and upload files restricted to authorized people.
 

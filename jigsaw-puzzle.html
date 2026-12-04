@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Put shaped pieces together to reveal a picture. Learn how to play Jigsaw Puzzle in PipliPop for Android.">
+  <meta name="theme-color" content="#FFF8F0">
+  <title>Jigsaw Puzzle – PipliPop</title>
+  <link rel="icon" href="pip.png" type="image/png">
+  <link rel="stylesheet" href="styles.css">
+  <script src="navigation.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="PipliPop home"><img src="pip.png" alt="" width="42" height="42">PipliPop</a>
+    <nav class="main-nav" aria-label="Main navigation">
+      <a href="index.html"><svg class="nav-icon" width="16" height="16" viewBox="0 0 16 16" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="m2 7 6-5 6 5v7H9.5v-4h-3v4H2z"/></svg>Home</a>
+      <details class="games-menu">
+        <summary class="games-current"><svg class="nav-icon" width="16" height="16" viewBox="0 0 16 16" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="1" y="4" width="14" height="8" rx="3"/><path d="M5 6.5v3M3.5 8h3m3.5 0h.01m2-1.5h.01"/></svg>Games</summary>
+        <ul class="games-dropdown">
+          <li><a href="memory-match.html"><img src="art/memory-match.webp" alt="" width="32" height="32">Memory Match</a></li>
+          <li><a href="block-rush.html"><img src="art/block-rush.webp" alt="" width="32" height="32">Block Rush</a></li>
+          <li><a href="coloring-world.html"><img src="art/coloring-world.webp" alt="" width="32" height="32">Coloring World</a></li>
+          <li><a href="sparkle-studio.html"><img src="art/sparkle-studio.webp" alt="" width="32" height="32">Sparkle Studio</a></li>
+          <li><a href="jigsaw-puzzle.html" aria-current="page"><img src="art/jigsaw-puzzle.webp" alt="" width="32" height="32">Jigsaw Puzzle</a></li>
+        </ul>
+      </details>
+      <a href="contact.html"><svg class="nav-icon" width="16" height="16" viewBox="0 0 16 16" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="1.5" y="3" width="13" height="10" rx="2"/><path d="m2 4 6 5 6-5"/></svg>Contact Us</a>
+      <a href="privacy-policy.html"><svg class="nav-icon" width="16" height="16" viewBox="0 0 16 16" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="7" width="10" height="7" rx="1.5"/><path d="M5 7V5a3 3 0 0 1 6 0v2m-3 3v1"/></svg>Privacy Policy</a>
+    </nav>
+  </header>
+  <main id="main" class="container game-guide jigsaw-puzzle">
+    <a class="guide-back" href="index.html#games">← All games</a>
+    <section class="guide-hero" aria-labelledby="game-title">
+      <div>
+        <h1 id="game-title">Jigsaw Puzzle</h1>
+        <p>Put shaped pieces together to reveal a picture.</p>
+        <a class="button" href="#how-to-play">How to play <span aria-hidden="true">↓</span></a>
+      </div>
+      <img src="art/jigsaw-puzzle.webp" alt="" width="360" height="360">
+    </section>
+    <fieldset class="guide-devices">
+      <legend>Screenshot view</legend>
+      <label><input type="radio" name="guide-device" value="phone" checked> Phone</label>
+      <label><input type="radio" name="guide-device" value="tablet"> Tablet</label>
+    </fieldset>
+    <section id="how-to-play" class="guide-walkthrough" aria-labelledby="steps-title">
+      <h2 id="steps-title">How to play</h2>
+      <ol class="walkthrough-steps">
+        <li class="walkthrough-step">
+          <div class="walkthrough-copy">
+            <h3>Choose a puzzle category</h3>
+            <p>Open Jigsaw Puzzle and select a group such as Animals, Vehicles, or Fruits. Puzzle Progress is available from this screen when you want to see what you have completed.</p>
+          </div>
+          <figure class="walkthrough-figure">
+            <img class="walkthrough-phone" src="art/guides/jigsaw-puzzle/01-phone.webp" alt="Jigsaw category picker and Puzzle Progress shortcut." width="560" height="1250" loading="lazy">
+            <img class="walkthrough-tablet" src="art/guides/jigsaw-puzzle/01-tablet.webp" alt="Jigsaw category picker and Puzzle Progress shortcut." width="1280" height="800" loading="lazy">
+          </figure>
+        </li>
+        <li class="walkthrough-step">
+          <div class="walkthrough-copy">
+            <h3>Choose the picture to build</h3>
+            <p>Tap a thumbnail to select your puzzle. In Animals, you can pick pictures such as Lion, Dolphin, Arctic Fox, Sloth, Hedgehog, or Lemur.</p>
+          </div>
+          <figure class="walkthrough-figure">
+            <img class="walkthrough-phone" src="art/guides/jigsaw-puzzle/02-phone.webp" alt="Picture picker with six animal puzzles." width="560" height="1250" loading="lazy">
+            <img class="walkthrough-tablet" src="art/guides/jigsaw-puzzle/02-tablet.webp" alt="Picture picker with six animal puzzles." width="1280" height="800" loading="lazy">
+          </figure>
+        </li>
+        <li class="walkthrough-step">
+          <div class="walkthrough-copy">
+            <h3>Pick a difficulty and get the pack if prompted</h3>
+            <p>Choose from Very Easy through Hardest. Start with Very Easy for placement guides, or try harder modes for fewer clues. If the app asks you to download a puzzle pack, follow the Google Play prompt.</p>
+          </div>
+          <figure class="walkthrough-figure">
+            <img class="walkthrough-phone" src="art/guides/jigsaw-puzzle/03-phone.webp" alt="Jigsaw Select Mode screen with five difficulty choices." width="560" height="1250" loading="lazy">
+            <img class="walkthrough-tablet" src="art/guides/jigsaw-puzzle/03-tablet.webp" alt="Jigsaw Select Mode screen with five difficulty choices." width="1280" height="800" loading="lazy">
+          </figure>
+        </li>
+        <li class="walkthrough-step">
+          <div class="walkthrough-copy">
+            <h3>Drag the pieces into place</h3>
+            <p>Drag a loose piece onto its matching position. A correctly placed piece snaps into the board. Keep going until the picture is complete. Use the pause button at the top if you need to stop for a moment.</p>
+          </div>
+          <figure class="walkthrough-figure">
+            <img class="walkthrough-phone" src="art/guides/jigsaw-puzzle/04-phone.webp" alt="Lion puzzle with loose pieces beside the board and Pause at the top." width="1280" height="574" loading="lazy">
+            <img class="walkthrough-tablet" src="art/guides/jigsaw-puzzle/04-tablet.webp" alt="Lion puzzle with loose pieces beside the board and Pause at the top." width="1280" height="800" loading="lazy">
+          </figure>
+        </li>
+        <li class="walkthrough-step">
+          <div class="walkthrough-copy">
+            <h3>Hold to see the finished picture</h3>
+            <p>Press and hold the small picture thumbnail beside Pause to enlarge the reference. Use the colors and details to work out where a piece belongs. Release the thumbnail to return to the board.</p>
+          </div>
+          <figure class="walkthrough-figure">
+            <img class="walkthrough-phone" src="art/guides/jigsaw-puzzle/05-phone.webp" alt="Enlarged lion picture over the puzzle board while the reference is held." width="1280" height="574" loading="lazy">
+            <img class="walkthrough-tablet" src="art/guides/jigsaw-puzzle/05-tablet.webp" alt="Enlarged lion picture over the puzzle board while the reference is held." width="1280" height="800" loading="lazy">
+          </figure>
+        </li>
+      </ol>
+    </section>
+    <nav class="more-games" aria-label="More PipliPop games">
+      <h2>More PipliPop games</h2>
+      <ul>
+        <li><a href="memory-match.html">Memory Match</a></li>
+        <li><a href="block-rush.html">Block Rush</a></li>
+        <li><a href="coloring-world.html">Coloring World</a></li>
+        <li><a href="sparkle-studio.html">Sparkle Studio</a></li>
+      </ul>
+    </nav>
+  </main>
+  <footer class="site-footer"><div class="footer-inner"><p class="footer-copy">&copy; 2026 PiplipopAIStudio</p><nav class="footer-links" aria-label="Footer navigation"><a href="contact.html">Contact Us</a><a href="privacy-policy.html">Privacy Policy</a></nav></div></footer>
+</body>
+</html>
